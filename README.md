@@ -2,7 +2,7 @@
 
 ## 🎬 Vídeo Demonstrativo
 
-[![SpaceRAG Demo](https://img.youtube.com/vi/TSZBbeuPL5w/0.jpg)](https://youtu.be/TSZBbeuPL5w)
+[![PyroWatch Demo](https://img.youtube.com/vi/TSZBbeuPL5w/0.jpg)](https://youtu.be/TSZBbeuPL5w)
 
 > Clique na imagem para assistir à demonstração completa no YouTube.
 
